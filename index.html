@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michel Halbwachs</title>
+  <meta name="description" content="Reports, projects and presentations by Michel Halbwachs on the degassing and exploitation of gas-rich lakes in Central Africa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Michel Halbwachs</h1>
+      <p class="dates">
+        <span lang="en">24 July 1943 – 12 March 2025</span>
+        <span lang="fr">24 juillet 1943 – 12 mars 2025</span>
+      </p>
+
+      <div class="lang-switch" role="group" aria-label="Language / Langue" data-active="en">
+        <button type="button" data-lang-choice="en" aria-pressed="true">English</button>
+        <button type="button" data-lang-choice="fr" aria-pressed="false">Français</button>
+      </div>
+
+      <p lang="en">
+        French volcanologist specializing in the degassing of lakes in Central Africa.
+        A university professor at Université Savoie Mont Blanc, he founded two companies,
+        Data Environment and then <a href="https://www.limnological-engineering.com/">Limnological Engineering</a>,
+        to carry out degassing projects at industrial scale. Michel Halbwachs's work focused on
+        Lake Kivu (Democratic Republic of the Congo and Rwanda), Lake Nyos (Cameroon) and the
+        Gulf of Kabuno (Democratic Republic of the Congo). This work helped prevent the risks linked to
+        gas accumulation and CO₂ emissions, while making use of the extracted methane to produce
+        electricity or to supply, for example, a cement plant, a tea factory and natural gas vehicles (NGV).
+        <br>
+        This website showcases 17 reports and studies produced during missions in Central Africa.
+      </p>
+
+      <p lang="fr">
+        Volcanologue français spécialiste du dégazage des lacs d’Afrique centrale.
+        Professeur des universités à l’Université Savoie Mont Blanc, il a fondé deux entreprises,
+        Data Environnement puis <a href="https://www.limnological-engineering.com/">Limnological Engineering</a>,
+        pour réaliser des projets de dégazage à l’échelle industrielle. Les travaux de Michel Halbwachs
+        ont porté sur le lac Kivu (République démocratique du Congo et Rwanda), le lac Nyos (Cameroun)
+        ainsi que sur le golfe de Kabuno (République démocratique du Congo). Ces travaux ont permis de
+        prévenir les risques liés à l’accumulation de gaz et aux émissions de CO₂, tout en valorisant le
+        méthane extrait pour produire de l’électricité ou alimenter par exemple une cimenterie, une usine
+        de thé et des véhicules au gaz naturel (GNV).
+        <br>
+        Ce site web valorise 17 rapports et études produits lors des différentes missions en Afrique centrale.
+      </p>
+    </div>
+
+    <div class="portrait" role="img" aria-label="Portrait de Michel Halbwachs">
+      <span class="portrait-initials" aria-hidden="true">MH</span>
+      <img src="portrait.jpg" alt="" onerror="this.remove()">
+    </div>
+
+<!--     <figure class="illustration">
+      <img src="illustration.png" width="1000" height="566" alt="">
+      <figcaption>
+        <span lang="en">Illustration of an offshore-type industrial facility</span>
+        <span lang="fr">Illustration d’une installation industrielle de type offshore</span>
+      </figcaption>
+    </figure> -->
+  </header>
+
+  <main>
+    <div class="controls">
+      <div class="control">
+        <label for="sort">
+          <span lang="en">Sort by year</span>
+          <span lang="fr">Trier par année</span>
+        </label>
+        <select id="sort">
+          <option value="desc" data-i18n="desc">Descending</option>
+          <option value="asc" data-i18n="asc">Ascending</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="doclang">
+          <span lang="en">Language</span>
+          <span lang="fr">Langue</span>
+        </label>
+        <select id="doclang">
+          <option value="" data-i18n="all">All</option>
+          <option value="en" data-i18n="langEn">English</option>
+          <option value="fr" data-i18n="langFr">French</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="location">
+          <span lang="en">Location</span>
+          <span lang="fr">Lieu</span>
+        </label>
+        <select id="location">
+          <option value="" data-i18n="all">All</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="grid" class="grid" aria-live="polite"></div>
+    <p id="error" class="error" hidden></p>
+    <noscript>
+      <p class="error" lang="en">JavaScript is required to display the list of documents.</p>
+      <p class="error" lang="fr">JavaScript est nécessaire pour afficher la liste des documents.</p>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <p lang="en">
+      Made by Maxence Larrieu • License
+      <a href="https://creativecommons.org/licenses/by/4.0/deed.en" target="_blank" rel="noopener license">Creative Commons BY</a>
+    </p>
+    <p lang="fr">
+      Réalisé par Maxence Larrieu • Licence
+      <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener license">Creative Commons BY</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
