@@ -10,6 +10,8 @@ const STRINGS = {
     desc: "Descending",
     asc: "Ascending",
     langEn: "English",
+    showing: (n, total) =>
+      "Showing " + n + " document" + (n === 1 ? "" : "s") + " out of " + total,
     langFr: "French",
     meta: "Reports, projects and presentations by Michel Halbwachs on the degassing and exploitation of gas-rich lakes in Central Africa.",
     errorLoad: (msg) =>
@@ -21,6 +23,8 @@ const STRINGS = {
     desc: "Descendant",
     asc: "Ascendant",
     langEn: "Anglais",
+    showing: (n, total) =>
+      "Affichage de " + n + " document" + (n > 1 ? "s" : "") + " sur " + total,
     langFr: "Français",
     meta: "Rapports, projets et présentations de Michel Halbwachs sur le dégazage et l'exploitation des lacs gazeux d'Afrique centrale.",
     errorLoad: (msg) =>
@@ -34,6 +38,8 @@ const errorBox = document.getElementById("error");
 const sortSelect = document.getElementById("sort");
 const locationSelect = document.getElementById("location");
 const docLangSelect = document.getElementById("doclang");
+const typeSelect = document.getElementById("doctype");
+const countEl = document.getElementById("count");
 const langSwitch = document.querySelector(".lang-switch");
 
 let items = [];
@@ -101,6 +107,18 @@ function languageLabel(item) {
   return "";
 }
 
+// "location" is a list in metadata.json (a document can concern several places);
+// a plain string is still accepted.
+function locationsOf(item) {
+  const raw = Array.isArray(item.location) ? item.location : [item.location];
+  return raw.filter(Boolean).map(String);
+}
+
+// Readable label for a document type: "published-paper" -> "published paper"
+function typeLabel(type) {
+  return String(type || "").replace(/[-_]+/g, " ").trim();
+}
+
 function makeTag(text, extraClass) {
   const li = document.createElement("li");
   li.className = "tag" + (extraClass ? " " + extraClass : "");
@@ -113,6 +131,15 @@ const PIN_ICON =
   '<path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>' +
   '</svg>';
 
+// Invisible tag that takes the place of a missing one, so that the tags of all cards
+// stay on the same lines.
+function makePlaceholderTag() {
+  const li = makeTag("\u00a0", "location");
+  li.style.visibility = "hidden";
+  li.setAttribute("aria-hidden", "true");
+  return li;
+}
+
 function makeLocationTag(text) {
   const li = makeTag("", "location");
   li.insertAdjacentHTML("afterbegin", PIN_ICON); // static markup, no user data
@@ -121,11 +148,17 @@ function makeLocationTag(text) {
 }
 
 function makeCard(item) {
-  const a = document.createElement("a");
+  // Local PDF if there is one, otherwise the web link (published papers have filename = null)
+  const href = item.filename
+    ? DATA_DIR + "/" + encodeURIComponent(item.filename)
+    : (item.weblink || "");
+  const a = document.createElement(href ? "a" : "div");
   a.className = "card";
-  a.href = DATA_DIR + "/" + encodeURIComponent(item.filename);
-  a.target = "_blank";
-  a.rel = "noopener";
+  if (href) {
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener";
+  }
 
   const h3 = document.createElement("h3");
   h3.textContent = titleOf(item) || item.filename;
@@ -133,12 +166,20 @@ function makeCard(item) {
 
   const tags = document.createElement("ul");
   tags.className = "tags";
+  // Order: year, document type, language, then location(s).
+  // A missing location is replaced by an invisible blank line at the end,
+  // so that the tags of neighbouring cards stay on the same lines.
   const year = yearOf(item);
-  if (year) tags.appendChild(makeTag(year, "year"));
+  tags.appendChild(year ? makeTag(year, "year") : makePlaceholderTag());
+  if (item.type) tags.appendChild(makeTag(typeLabel(item.type)));
   const docLang = languageLabel(item);
   if (docLang) tags.appendChild(makeTag(docLang, "language"));
-  if (item.type) tags.appendChild(makeTag(item.type));
-  if (item.location) tags.appendChild(makeLocationTag(item.location));
+  const places = locationsOf(item);
+  if (places.length) {
+    for (const place of places) tags.appendChild(makeLocationTag(place));
+  } else {
+    tags.appendChild(makePlaceholderTag());
+  }
   a.appendChild(tags);
   return a;
 }
@@ -157,16 +198,19 @@ function compare(a, b, order) {
 
 function update() {
   const place = locationSelect.value;
+  const kind = typeSelect.value;          // document type, "" = all
   const docLang = docLangSelect.value;   // "", "en" or "fr": language of the document
   const shown = items
-    .filter((it) => !place || it.location === place)
+    .filter((it) => !place || locationsOf(it).includes(place))
     .filter((it) => !docLang || it.language === docLang)
+    .filter((it) => !kind || it.type === kind)
     .sort((a, b) => compare(a, b, sortSelect.value));
   grid.replaceChildren(...shown.map(makeCard));
+  if (countEl) countEl.textContent = t("showing", shown.length, items.length);
 }
 
 function fillLocations() {
-  const places = [...new Set(items.map((it) => it.location).filter(Boolean))]
+  const places = [...new Set(items.flatMap(locationsOf))]
     .sort((a, b) => a.localeCompare(b, "fr"));
   for (const p of places) {
     const opt = document.createElement("option");
@@ -176,7 +220,19 @@ function fillLocations() {
   }
 }
 
+function fillTypes() {
+  const kinds = [...new Set(items.map((it) => it.type).filter(Boolean))]
+    .sort((a, b) => typeLabel(a).localeCompare(typeLabel(b), "fr"));
+  for (const k of kinds) {
+    const opt = document.createElement("option");
+    opt.value = k;
+    opt.textContent = typeLabel(k);
+    typeSelect.appendChild(opt);
+  }
+}
+
 sortSelect.addEventListener("change", update);
+typeSelect.addEventListener("change", update);
 locationSelect.addEventListener("change", update);
 docLangSelect.addEventListener("change", update);
 
@@ -189,6 +245,7 @@ fetch(METADATA_URL)
   })
   .then((data) => {
     items = data;
+    fillTypes();
     fillLocations();
     update();
   })

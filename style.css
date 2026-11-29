@@ -140,7 +140,7 @@ main { margin-top: clamp(1.5rem, 4vw, 2.5rem); }
 .illustration { grid-column: 1 / -1; margin: 0; text-align: center; }
 .illustration img {
   display: block;
-  width: min(100%, 50rem);
+  width: min(100%, 24rem);
   height: auto;
   margin: 0 auto;
   border: 1px solid var(--line);
@@ -155,6 +155,13 @@ main { margin-top: clamp(1.5rem, 4vw, 2.5rem); }
 h2 {
   margin: clamp(2rem, 5vw, 3rem) 0 1.25rem;
   font: 600 1.75rem/1.2 var(--serif);
+}
+
+.count {
+  margin: 0 0 1.5rem;
+  text-align: left;
+  font: 400 0.9375rem/1.4 var(--sans);
+  color: var(--muted);
 }
 
 .grid {

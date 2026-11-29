@@ -41,7 +41,7 @@
         gas accumulation and CO₂ emissions, while making use of the extracted methane to produce
         electricity or to supply, for example, a cement plant, a tea factory and natural gas vehicles (NGV).
         <br>
-        This website showcases 17 reports and studies produced during missions in Central Africa.
+        This website showcases scientific papers and reports about missions in Central Africa.
       </p>
 
       <p lang="fr">
@@ -55,7 +55,7 @@
         méthane extrait pour produire de l’électricité ou alimenter par exemple une cimenterie, une usine
         de thé et des véhicules au gaz naturel (GNV).
         <br>
-        Ce site web valorise 17 rapports et études produits lors des différentes missions en Afrique centrale.
+        Ce site permet de naviguer dans les publications et les rapports des missions réalisées en Afrique Centrale.
       </p>
     </div>
 
@@ -64,13 +64,14 @@
       <img src="portrait.jpg" alt="" onerror="this.remove()">
     </div>
 
-<!--     <figure class="illustration">
-      <img src="illustration.png" width="1000" height="566" alt="">
+    <!-- <figure class="illustration">
+      <img src="illustration.jpg" width="1000" height="566" alt="">
       <figcaption>
         <span lang="en">Illustration of an offshore-type industrial facility</span>
         <span lang="fr">Illustration d’une installation industrielle de type offshore</span>
       </figcaption>
     </figure> -->
+
   </header>
 
   <main>
@@ -86,14 +87,12 @@
         </select>
       </div>
       <div class="control">
-        <label for="doclang">
-          <span lang="en">Language</span>
-          <span lang="fr">Langue</span>
+        <label for="doctype">
+          <span lang="en">Document type</span>
+          <span lang="fr">Type de document</span>
         </label>
-        <select id="doclang">
+        <select id="doctype">
           <option value="" data-i18n="all">All</option>
-          <option value="en" data-i18n="langEn">English</option>
-          <option value="fr" data-i18n="langFr">French</option>
         </select>
       </div>
       <div class="control">
@@ -105,7 +104,20 @@
           <option value="" data-i18n="all">All</option>
         </select>
       </div>
+      <div class="control">
+        <label for="doclang">
+          <span lang="en">Language</span>
+          <span lang="fr">Langue</span>
+        </label>
+        <select id="doclang">
+          <option value="" data-i18n="all">All</option>
+          <option value="en" data-i18n="langEn">English</option>
+          <option value="fr" data-i18n="langFr">French</option>
+        </select>
+      </div>
     </div>
+
+    <p id="count" class="count"></p>
 
     <div id="grid" class="grid" aria-live="polite"></div>
     <p id="error" class="error" hidden></p>
@@ -117,11 +129,11 @@
 
   <footer class="site-footer">
     <p lang="en">
-      Made by Maxence Larrieu • License
+      Made by <a href="https://maxence.larri.eu" target="_blank" rel="noopener">Maxence Larrieu</a> • License
       <a href="https://creativecommons.org/licenses/by/4.0/deed.en" target="_blank" rel="noopener license">Creative Commons BY</a>
     </p>
     <p lang="fr">
-      Réalisé par Maxence Larrieu • Licence
+      Réalisé par <a href="https://maxence.larri.eu" target="_blank" rel="noopener">Maxence Larrieu</a> • Licence
       <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener license">Creative Commons BY</a>
     </p>
   </footer>

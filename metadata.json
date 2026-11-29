@@ -7,11 +7,10 @@
     "language": "en",
     "date": "2020-03",
     "type": "Technical-report",
-    "location": "",
-    "comment": "",
-    "weblink": "",
-    "abstract": "",
-    "pages": null
+    "location": [],
+    "comment": "en modération",
+    "weblink": "https://hal.science/hal-05887109v1",
+    "abstract": "A two-phase flow (gas plus liquid) can naturally settle in a column where water with concentrated dissolved gas is elevated. Bubbles can appear, sooner or later after the water reaches the level where saturation is encountered because of the diminishing pressure. We investigate the fact that if no external action is performed, the \"natural\" bubbling happens much too late and in insufficient quantity for the equilibrium between the two phases to be reached on top of the column, thus leaving a high concentration of gas dissolved in supersaturated water. In the context of methane extraction, this leads to a catastrophic inefficiency, because a great proportion of the methane will be rejected, still dissolved in the re-injected water, and will be definitively lost. Moreover, the flow extracted in the column will be limited, and the plant will produce little power."
   },
   {
     "filename": "2017-Halbwachs--dispositif-dextraction-du-méthane-du-lac-kivu.pdf",
@@ -20,12 +19,13 @@
     "title_fr": "Dispositif d'extraction du méthane du lac Kivu",
     "language": "fr",
     "date": "2017-09",
-    "type": "Installation review",
-    "location": "lac Kivu",
+    "type": "Technical-report",
+    "location": [
+      "lac Kivu"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2015-Halbwachs--reply-to-a-lkmp-tender.pdf",
@@ -35,11 +35,10 @@
     "language": "en",
     "date": "2015-05",
     "type": "Project-proposal",
-    "location": "",
+    "location": [],
     "comment": "pas d'auteur, attention aux droits",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2015-Halbwachs--sauver-le-lac-kivu-dune-catastrophe-programmée-plaidoyer-pour-une-exploitation-optimale-de-la-ressource-de-méthane-du-la.pdf",
@@ -49,11 +48,12 @@
     "language": "fr",
     "date": "2015-04",
     "type": "Technical-report",
-    "location": "lac Kivu",
-    "comment": "deposit in HAL on 2026-11-29",
-    "weblink": "",
-    "abstract": "Plus de six ans après la publication des *Management Prescriptions* (MPs), ce texte revient sur deux questions que ses auteurs estiment restées sans réponse : les conséquences du rejet des eaux dégazées dans le lac Kivu et l’efficacité des technologies utilisées pour extraire le méthane. Selon leur analyse, la dilution de la ressource par les eaux rejetées pourrait rendre une grande partie du méthane inaccessible. Ils estiment également que les procédés d’extraction envisagés pourraient renvoyer dans les eaux de rejet environ la moitié du méthane prélevé. À partir de ces hypothèses, ils évaluent à 15 % la part du méthane initialement présent dans la ressource qui serait effectivement exploitée. Le texte retrace les démarches entreprises depuis les travaux réglementaires de 2009, notamment les expertises et ateliers organisés avec les autorités du Rwanda et de la République démocratique du Congo. Il plaide pour une réévaluation des recommandations relatives au rejet des eaux dégazées et pour l’ajout d’un critère mesurant la performance des technologies d’extraction. Les auteurs considèrent qu’une expertise indépendante en mécanique des fluides est nécessaire pour évaluer les solutions proposées.",
-    "pages": null
+    "location": [
+      "lac Kivu"
+    ],
+    "comment": "en modération",
+    "weblink": "https://hal.science/hal-05886401v1",
+    "abstract": "Plus de six ans après la publication des *Management Prescriptions* (MPs), ce texte revient sur deux questions que ses auteurs estiment restées sans réponse : les conséquences du rejet des eaux dégazées dans le lac Kivu et l’efficacité des technologies utilisées pour extraire le méthane. Selon leur analyse, la dilution de la ressource par les eaux rejetées pourrait rendre une grande partie du méthane inaccessible. Ils estiment également que les procédés d’extraction envisagés pourraient renvoyer dans les eaux de rejet environ la moitié du méthane prélevé. À partir de ces hypothèses, ils évaluent à 15 % la part du méthane initialement présent dans la ressource qui serait effectivement exploitée. Le texte retrace les démarches entreprises depuis les travaux réglementaires de 2009, notamment les expertises et ateliers organisés avec les autorités du Rwanda et de la République démocratique du Congo. Il plaide pour une réévaluation des recommandations relatives au rejet des eaux dégazées et pour l’ajout d’un critère mesurant la performance des technologies d’extraction. Les auteurs considèrent qu’une expertise indépendante en mécanique des fluides est nécessaire pour évaluer les solutions proposées."
   },
   {
     "filename": "2015-Halbwachs--extraction-du-méthane-du-lac-kivu.pdf",
@@ -63,11 +63,12 @@
     "language": "fr",
     "date": "2015-03",
     "type": "Project-proposal",
-    "location": "lac Kivu",
+    "location": [
+      "lac Kivu"
+    ],
     "comment": "doit être la fusion de a et b",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2014-Halbwachs--alimentation-des-véhicules-de-goma-par-du-gnv.pdf",
@@ -77,11 +78,12 @@
     "language": "fr",
     "date": "2014-11",
     "type": "Project-proposal",
-    "location": "lac Kivu",
+    "location": [
+      "lac Kivu"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "Nous proposons dans ce texte d’utiliser un mélange gazeux à plus de 90% de méthane pour remplacer\nl’essence et le gasoil sur les véhicules circulant à Goma. L’utilisation du GNV est maintenant très répandue\nsur la totalité de la planète, notamment en Chine, Pakistan, Amérique du sud, mais aussi en Europe. La\nquasi-totalité des constructeurs automobiles présentent des modèles GNV ou hybrides sur le marché.",
-    "pages": null
+    "abstract": "Nous proposons dans ce texte d’utiliser un mélange gazeux à plus de 90% de méthane pour remplacer\nl’essence et le gasoil sur les véhicules circulant à Goma. L’utilisation du GNV est maintenant très répandue\nsur la totalité de la planète, notamment en Chine, Pakistan, Amérique du sud, mais aussi en Europe. La\nquasi-totalité des constructeurs automobiles présentent des modèles GNV ou hybrides sur le marché."
   },
   {
     "filename": "2014-Halbwachs--projet-de-production-de-gnv-à-partir-du-méthane-extrait-du-lac-kivu.pdf",
@@ -91,11 +93,12 @@
     "language": "fr",
     "date": "2014-11",
     "type": "Project-proposal",
-    "location": "lac Kivu",
+    "location": [
+      "lac Kivu"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2014-Halbwachs--golfe-de-kabuno-projet-de-dégazage-industriel.pdf",
@@ -105,11 +108,12 @@
     "language": "fr",
     "date": "2014-06",
     "type": "Project-proposal",
-    "location": "Golfe de Kabuno",
+    "location": [
+      "golfe de Kabuno"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2014-Halbwachs--50-mw-power-generation-project.pdf",
@@ -119,11 +123,10 @@
     "language": "en",
     "date": "2014-04",
     "type": "Project-proposal",
-    "location": "",
+    "location": [],
     "comment": "ajouter auteur",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2004-Halbwachs--methane-exploitation-in-lake-kivu-pilot-station-project-submitted-to-the-government-of-rwanda.pdf",
@@ -133,11 +136,12 @@
     "language": "en",
     "date": "2004-10",
     "type": "Project-proposal",
-    "location": "lac Kivu",
+    "location": [
+      "lac Kivu"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2003-Halbwachs--exploitation-du-méthane-du-lac-kivu-projet-de-station-pilote.pdf",
@@ -147,11 +151,12 @@
     "language": "fr",
     "date": "2003-06",
     "type": "Project-bilan",
-    "location": "lac Kivu",
-    "comment": "version FR de Rapport 2003 Anglais nov 2004_MH",
+    "location": [
+      "lac Kivu"
+    ],
+    "comment": "(version FR de Rapport 2003 Anglais nov 2004_MH). Contient une annexe de qualité « Report of the scientific expeditions to Lake Kivu in November 2003 and February 2004 »",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2003-Halbwachs--the-exploitation-of-methane-in-lake-kivu-pilot-station-project.pdf",
@@ -161,11 +166,12 @@
     "language": "en",
     "date": "2003-06",
     "type": "Project-bilan",
-    "location": "lac Kivu",
+    "location": [
+      "lac Kivu"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2012-Halbwachs--projet-de-construction-dune-centrale-hydroélectrique-sur-le-barrage-naturel-du-lac-nyos.pdf",
@@ -175,11 +181,12 @@
     "language": "fr",
     "date": "2012-07-05 00:00:00",
     "type": "Project-proposal",
-    "location": "lac Nyos",
+    "location": [
+      "lac Nyos"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2004-Halbwachs--exploitation-du-gaz-du-lac-kivu.pdf",
@@ -189,11 +196,12 @@
     "language": "fr",
     "date": "2004-11-02 00:00:00",
     "type": "Project-proposal",
-    "location": "lac Kivu",
-    "comment": "c'est une annexe",
+    "location": [
+      "lac Kivu"
+    ],
+    "comment": "Ne contiuent pas d’auteur",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2004-Halbwachs--extraction-de-méthane-pour-lalimentation-de-lusine-à-thé-pfunda-(gisenyi).pdf",
@@ -203,11 +211,12 @@
     "language": "fr",
     "date": "2004-09-28 00:00:00",
     "type": "Project-proposal",
-    "location": "lac Kivu",
+    "location": [
+      "lac Kivu"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2004-Halbwachs--valorisation-du-méthane-du-lac-kivu.pdf",
@@ -217,11 +226,12 @@
     "language": "fr",
     "date": "2004-04-30 00:00:00",
     "type": "Project-proposal",
-    "location": "lac Kivu",
+    "location": [
+      "lac Kivu"
+    ],
     "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
   },
   {
     "filename": "2001-Halbwachs--rapport-de-mission-hsf-nyos-2001-barage-naturel.pdf",
@@ -231,10 +241,87 @@
     "language": "fr",
     "date": "2001",
     "type": "Project-bilan",
-    "location": "lac Nyos",
-    "comment": "étude commanditée par Michel H., attention aux droits",
+    "location": [
+      "lac Nyos"
+    ],
+    "comment": "",
     "weblink": "",
-    "abstract": "",
-    "pages": null
+    "abstract": ""
+  },
+  {
+    "filename": null,
+    "original_title": "Weak mixing in Lake Kivu: New insights indicate increasing risk of uncontrolled gas eruption",
+    "title_en": "Weak mixing in Lake Kivu: New insights indicate increasing risk of uncontrolled gas eruption",
+    "title_fr": "",
+    "language": "en",
+    "date": "2005-07-26 00:00:00",
+    "type": "Published-paper",
+    "location": [
+      "lac Kivu"
+    ],
+    "comment": "",
+    "weblink": "https://hal.science/hal-05886875",
+    "abstract": "The deep waters of the East African Rift Lake Kivu contain large amounts of dissolved carbon dioxide and methane. The release of a fraction of these gases, which could be triggered by a magma eruption within the lake, would have catastrophic consequences for the two million people living on its shore. Up to now the safety assessment of the lake was based on the assumption that the gas concentrations in the deep waters are in a steady state with a residence time of 400 years. Turbulent transport was regarded as the main pathway of vertical exchange. Recent measurements and the analysis of the vertical transport processes in the lake radically change this evaluation. The vertical turbulent exchange is negligible, as documented by a spectacular set of several hundred double-diffusive layers. Gases are mainly transported out of the deep zones by a slow upwelling with a residence time of 800-1000 years. Our results indicate that the methane production within the sediment has recently increased, leading to a gas accumulation in the deep waters and consequently decreasing the heat input needed to trigger a devastating gas release. With the estimated current CH 4 production, the gas concentrations could approach saturation within this century."
+  },
+  {
+    "filename": null,
+    "original_title": "Final step of the 32-year Lake Nyos degassing adventure: Natural CO2 recharge is to be balanced by discharge through the degassing pipes",
+    "title_en": "Final step of the 32-year Lake Nyos degassing adventure: Natural CO2 recharge is to be balanced by discharge through the degassing pipes",
+    "title_fr": "",
+    "language": "en",
+    "date": "2020-07",
+    "type": "Published-paper",
+    "location": [
+      "lac Nyos"
+    ],
+    "comment": "",
+    "weblink": "https://hal.science/hal-05776826v1",
+    "abstract": "In wake of the lakes Monoun and Nyos disasters, the aim of the Nyos Organ Pipes Program was clearly to mitigate the hazard of a limnic eruption at both lakes in the coming decades. Due to the carbon dioxide natural recharge of the Nyos lake water, the self-siphon degassing pipes had been progressively scaled up since 1992 in order to liberate most of the CO2 content of the lake in a reasonable time. One of the pipes was also fine-tuned to exactly counterbalance for the CO2 recharge on the long term. In less than thirty years, both objectives have been met by a team of French scientists, engineers and technicians. Here we show that the continuous operation of no more than a single degassing pipe, as already installed in Lake Nyos since 2001 and refurbished in 2011, could match the natural CO2 recharge rate. The safeguarding, without any human intervention, of a visible water jet, equally feasible at Lake Monoun, will sustain the awareness of scientists and institutions in charge, and will perpetuate their commitment to decrease the risk of a new disaster among the Nyos and Monoun lakeside residents."
+  },
+  {
+    "filename": null,
+    "original_title": "Removing CO 2 from Lake Nyos in Cameroon",
+    "title_en": "Removing CO 2 from Lake Nyos in Cameroon",
+    "title_fr": "",
+    "language": "en",
+    "date": "2001-04",
+    "type": "Published-paper",
+    "location": [
+      "lac Nyos"
+    ],
+    "comment": "",
+    "weblink": "https://hal.science/hal-05886877v1",
+    "abstract": "The degassing experiment ongoing AT Lake Nyos, Cameroon, is not “unprecedented,” as John Pickrell says in his News of the Week article “Scientists begin taming killer lake”(9 Feb., p. 965). It was proved feasible, with pipes of the same diameter, at Monoun in 1992 and at Nyos in 1995. Water from the lake bottom travels up through the pipes, and the CO 2 is released in a jet of spray 45 meters high as it comes out of solution near the surface. Scaling up this experiment by adding five similar pipes will allow the elimination of most of the 300 million cubic meters of CO 2 currently dissolved in the lake's deep waters within 5 years. There are concerns, however, that water discharged from the jet might play the role of cold rainwater, sometimes put forward as the ultimate cause of the Nyos and Monoun limnic eruption disasters. Indeed, the∼ 2500 square meters of the lake surface sprinkled by the jet receive about the equivalent of a heavy tropical rain (∼ 8 centimeters per hour). But the water resulting from the removal of CO 2 is not “dense” water—it is lighter than the bottom water precisely because it is not laden with CO 2. Moreover, it has been found that expansion of the gas en route to the surface through the degassing pipe is almost isothermal because of the low gas/water mass ratio of the fluid being vented—the 1.8 C temperature drop of the two-phase flow along the pipe brings the 25.2 C bottom water to a temperature very close to the mean temperature of surface water (22 to 23 C). Also, because the jet is 0.1 in relative density, it breaks down as a hazy spray that thermally equilibrates swiftly with air and mixes uniformly with surface water. Even in a worst case scenario, the penetration depth of discharged water has been calculated to be above the chemocline currently existing at 44 meters (1). Therefore, concerns about cool water sinking and disturbing deep layers as a consequence of the degassing process are not relevant."
+  },
+  {
+    "filename": null,
+    "original_title": "Degassing the \"Killer Lakes\" Nyos and Monoun, Cameroon",
+    "title_en": "Degassing the \"Killer Lakes\" Nyos and Monoun, Cameroon",
+    "title_fr": "",
+    "language": "en",
+    "date": "2004-07-24 00:00:00",
+    "type": "Published-paper",
+    "location": [
+      "lac Nyos",
+      "lac Monoun"
+    ],
+    "comment": "",
+    "weblink": "https://hal.science/hal-03047251",
+    "abstract": "A unique humanitarian, scientific, and technical experiment is currently taking place in a forgotten mountainous region of West Africa. The experiment is on the verge of reaching its operational stage, which consists of the eradication of a “new” natural hazard; one that is potentially devastating, but which has been known for only 20 years. The Lake Nyos catastrophe, which claimed 1800 victims in August 1986, was not unprecedented. Indeed, 2 years previously a lethal gas burst, originating from nearby Lake Monoun in the same remote area of Cameroon, killed 37 people—an odd and tragic episode that went almost unnoticed. One had never before heard of Mother Nature asphyxiating human beings and most higher animals on such a scale in a single and brief non‐volcanic event."
+  },
+  {
+    "filename": null,
+    "original_title": "Human health and vulnerability in the Nyiragongo volcano eruption and humanitarian crisis at Goma, Democratic Republic of Congo",
+    "title_en": "Human health and vulnerability in the Nyiragongo volcano eruption and humanitarian crisis at Goma, Democratic Republic of Congo",
+    "title_fr": "",
+    "language": "en",
+    "date": "2003-01",
+    "type": "Published-paper",
+    "location": [
+      "Lake Kivu"
+    ],
+    "comment": "",
+    "weblink": "https://hal.science/hal-03897200",
+    "abstract": "Background: Two lava flows from Nyiragongo volcano in January 18, 2002, made 120,000 people homeless and destroyed the fragile lifelines of Goma, a city on the shore of Lake Kivu located in eastern Democratic Republic of Congo in an area of humanitarian crisis. Methods: We made two field studies in Goma, in January and March 2002, to evaluate the health impact, including the cholera risk, a key factor in crisis management in Goma since the epidemic in refugee camps in 1994. Findings: Self-evacuation by most of the population was followed by re-occupation of Goma starting within two days and before the lava flows had cooled. Ground emissions of methane were associated with minor explosions, but there was little hazard of carbon dioxide from fissures. Apart from air pollution due to the fires ignited by the lava, air quality was unaffected, and fluoride levels in drinking water remained low. The destruction of housing resulted in overcrowding and 15,000 people relocated in camps, whilst the loss of lifelines placed pressure on the availability of food and fuel and the means for boiling or chlorinating water from the lake. Epidemiological surveillance found no major increases in infectious disease. Interpretation: Rapid response by relief agencies and local utilities workers prevented major epidemics, including cholera, but about 160 people died in the event. A future rifting eruption might trigger devastating lava-water explosions or a carbon dioxide/methane gas burst from Lake Kivu, which could lead to a greater loss of life than would arise from moving the population (c. 500,000) in a planned evacuation. Disaster planning and mitigation of these new risks will require resolution of the humanitarian crisis to be effective."
   }
 ]
