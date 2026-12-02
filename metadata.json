@@ -23,8 +23,8 @@
     "location": [
       "lac Kivu"
     ],
-    "comment": "",
-    "weblink": "",
+    "comment": "en modération",
+    "weblink": "https://hal.science/hal-05888967v1",
     "abstract": ""
   },
   {
@@ -66,8 +66,8 @@
     "location": [
       "lac Kivu"
     ],
-    "comment": "doit être la fusion de a et b",
-    "weblink": "",
+    "comment": "en modération",
+    "weblink": "https://hal.science/hal-05888971v1",
     "abstract": ""
   },
   {
@@ -81,8 +81,8 @@
     "location": [
       "lac Kivu"
     ],
-    "comment": "",
-    "weblink": "",
+    "comment": "en modération",
+    "weblink": "https://hal.science/hal-05888975v1",
     "abstract": "Nous proposons dans ce texte d’utiliser un mélange gazeux à plus de 90% de méthane pour remplacer\nl’essence et le gasoil sur les véhicules circulant à Goma. L’utilisation du GNV est maintenant très répandue\nsur la totalité de la planète, notamment en Chine, Pakistan, Amérique du sud, mais aussi en Europe. La\nquasi-totalité des constructeurs automobiles présentent des modèles GNV ou hybrides sur le marché."
   },
   {
@@ -111,8 +111,8 @@
     "location": [
       "golfe de Kabuno"
     ],
-    "comment": "",
-    "weblink": "",
+    "comment": "en modération",
+    "weblink": "https://hal.science/hal-05888977v1",
     "abstract": ""
   },
   {
@@ -150,7 +150,7 @@
     "title_fr": "Exploitation du méthane du lac Kivu. Projet de station pilote",
     "language": "fr",
     "date": "2003-06",
-    "type": "Project-bilan",
+    "type": "Project-report",
     "location": [
       "lac Kivu"
     ],
@@ -165,7 +165,7 @@
     "title_fr": "L'exploitation du méthane du lac Kivu. Projet de station pilote",
     "language": "en",
     "date": "2003-06",
-    "type": "Project-bilan",
+    "type": "Project-report",
     "location": [
       "lac Kivu"
     ],
@@ -240,7 +240,7 @@
     "title_fr": "rapport de mission HSF NYOS 2001 barage naturel",
     "language": "fr",
     "date": "2001",
-    "type": "Project-bilan",
+    "type": "Project-report",
     "location": [
       "lac Nyos"
     ],
@@ -318,10 +318,10 @@
     "date": "2003-01",
     "type": "Published-paper",
     "location": [
-      "Lake Kivu"
+      "lac Kivu"
     ],
     "comment": "",
-    "weblink": "https://hal.science/hal-03897200",
+    "weblink": "https://archive.org/details/2003-human-health-nyiragongo-volcano-eruption",
     "abstract": "Background: Two lava flows from Nyiragongo volcano in January 18, 2002, made 120,000 people homeless and destroyed the fragile lifelines of Goma, a city on the shore of Lake Kivu located in eastern Democratic Republic of Congo in an area of humanitarian crisis. Methods: We made two field studies in Goma, in January and March 2002, to evaluate the health impact, including the cholera risk, a key factor in crisis management in Goma since the epidemic in refugee camps in 1994. Findings: Self-evacuation by most of the population was followed by re-occupation of Goma starting within two days and before the lava flows had cooled. Ground emissions of methane were associated with minor explosions, but there was little hazard of carbon dioxide from fissures. Apart from air pollution due to the fires ignited by the lava, air quality was unaffected, and fluoride levels in drinking water remained low. The destruction of housing resulted in overcrowding and 15,000 people relocated in camps, whilst the loss of lifelines placed pressure on the availability of food and fuel and the means for boiling or chlorinating water from the lake. Epidemiological surveillance found no major increases in infectious disease. Interpretation: Rapid response by relief agencies and local utilities workers prevented major epidemics, including cholera, but about 160 people died in the event. A future rifting eruption might trigger devastating lava-water explosions or a carbon dioxide/methane gas burst from Lake Kivu, which could lead to a greater loss of life than would arise from moving the population (c. 500,000) in a planned evacuation. Disaster planning and mitigation of these new risks will require resolution of the humanitarian crisis to be effective."
   }
 ]
