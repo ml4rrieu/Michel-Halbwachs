@@ -13,7 +13,8 @@ Rules
     * location            : "lac Kivu, lac Nyos" -> ["lac Kivu", "lac Nyos"] ("NA" and empty values are ignored)
     * date                : kept as written in the table ("2020-03", "2001"); real Excel dates become YYYY-MM-DD
     * weblink             : copied from the "weblink" column ('' if the cell is empty)
-    * rows whose comment contains "confidentiel", and rows without language, are not exported
+    * rows whose comment contains "confidentiel" or "ne_pas_partager", and rows without language,
+      are not exported
 
 Usage:
     python table_to_json.py
@@ -33,6 +34,8 @@ import pandas as pd
 
 DEFAULT_XLSX = "2026-12--manage-document-to-share.xlsx"
 DEFAULT_OUT = "metadata.json"
+# Rows whose comment contains one of these words are not exported
+SKIP_WORDS = ("confidentiel", "ne_pas_partager")
 
 
 def first_col(df, names):
@@ -105,7 +108,8 @@ def main():
         if not title:
             continue  # empty row
 
-        if col_comment and "confidentiel" in text(row[col_comment]).lower():
+        comment = text(row[col_comment]).lower() if col_comment else ""
+        if any(w in comment for w in SKIP_WORDS):
             confidential.append(title)
             continue
 
@@ -141,7 +145,7 @@ def main():
         f.write("\n")
 
     print(f"{len(entries)} entrie(s) written to '{out}'.")
-    for label, items in (("Skipped (confidentiel)", confidential),
+    for label, items in (("Skipped (confidentiel / ne_pas_partager)", confidential),
                          ("Skipped (no language)", no_lang),
                          ("Title translation missing", no_translation)):
         if items:
