@@ -39,8 +39,7 @@ body {
   grid-template-columns: minmax(0, 1fr) minmax(10rem, 17rem);
   gap: clamp(1.5rem, 5vw, 4rem);
   align-items: start;
-  padding-bottom: clamp(2rem, 5vw, 3.5rem);
-  border-bottom: 2px solid var(--water);
+  padding-bottom: clamp(1.5rem, 4vw, 2.5rem);
 }
 h1 {
   margin: 0 0 0.5rem;
@@ -60,7 +59,54 @@ a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
 /* Sort and filter controls */
 /* Sort and filter controls */
-main { margin-top: clamp(1.5rem, 4vw, 2.5rem); }
+main { margin-top: 0; }
+
+/* Tabs (they replace the line under the header): the selected tab is underlined in colour */
+.tabs {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+  border-bottom: 1px solid var(--line);
+}
+.tabs [role="tab"] {
+  margin-bottom: -1px;               /* the underline sits on the bar's line */
+  padding: 0.75rem 1.25rem 0.65rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  font: 400 1.1875rem/1.2 var(--serif);
+  color: var(--muted);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.tabs [role="tab"]:hover { color: var(--ink); border-bottom-color: var(--line); }
+.tabs [role="tab"][aria-selected="true"] {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--water);
+}
+.tabs [role="tab"]:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+.tab-panel:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+
+/* Story tab */
+.story-figure { margin: 2rem 0 2.25rem; }
+.story-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+.story-figure figcaption {
+  margin-top: 0.6rem;
+  font: italic 400 0.9375rem/1.5 var(--serif);
+  color: var(--muted);
+}
+.story article { max-width: 68ch; }
+.story p {
+  margin: 0 0 1.15rem;
+  font: 400 1.125rem/1.7 var(--serif);
+}
 
 .controls {
   display: flex;
@@ -112,6 +158,7 @@ main { margin-top: clamp(1.5rem, 4vw, 2.5rem); }
   font: 500 1.0625rem/1.4 var(--sans);
 }
 .hero-text p.dates, .hero-text p.role { max-width: none; }
+.bio p { margin-bottom: 0; }
 .hero-text p {
   max-width: 62ch;
   margin: 0 0 1rem;
@@ -205,6 +252,88 @@ h2 {
 .tag .icon { flex: none; }
 .tag.year { background: var(--water); border-color: var(--water); color: var(--water-ink); font-weight: 500; }
 
+/* Open card: full width, tags on one line, abstract and button to the document */
+.card { position: relative; cursor: pointer; }
+.card-toggle {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.card-toggle:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+.card:focus-within { border-color: var(--water); }
+.card.is-open {
+  grid-column: 1 / -1;
+  justify-content: flex-start;
+  min-height: 0;
+  gap: 1rem;
+  padding: 1.5rem 1.5rem 1.375rem;
+  border-color: var(--water);
+}
+.card.is-open h3 { font-size: 1.5rem; padding-right: 2.75rem; } /* room for the close button */
+.card-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font: 400 1.5rem/1 var(--sans);
+  cursor: pointer;
+}
+.card-close:hover { border-color: var(--water); color: var(--ink); }
+.card-close:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* Opening / closing animation (View Transitions API, see toggleCard in script.js) */
+::view-transition-group(*) {
+  animation-duration: 1.85s;
+  animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+.card-details { animation: details-in 1.85s ease both; }
+@keyframes details-in {
+  from { opacity: 0; transform: translateY(-0.4rem); }
+  to   { opacity: 1; transform: none; }
+}
+.card.is-open .tags { flex-direction: row; flex-wrap: wrap; }
+.card.is-open .tags [aria-hidden="true"] { display: none; }
+.card-details { cursor: auto; }
+.abstract {
+  max-width: 75ch;
+  margin: 0 0 1.25rem;
+  font: 400 1.0625rem/1.65 var(--serif);
+}
+.doc-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  background: var(--water);
+  color: var(--water-ink);
+  font: 500 0.9375rem var(--sans);
+  text-decoration: none;
+}
+.doc-button:hover { text-decoration: underline; }
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 .error { padding: 1rem; border: 1px solid var(--focus); border-radius: 2px; }
 
 /* Footer */
@@ -230,6 +359,8 @@ img, svg { max-width: 100%; }
   .hero { grid-template-columns: 1fr; gap: 1.25rem; }
   .portrait { width: 9rem; order: -1; }
   .hero-text p { font-size: 1.0625rem; }
+  .tabs [role="tab"] { padding: 0.65rem 0.9rem 0.55rem; font-size: 1.0625rem; }
+  .story p { font-size: 1.0625rem; }
   .card { min-height: 0; }
 }
 @media (max-width: 24rem) {
@@ -237,6 +368,14 @@ img, svg { max-width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
+  .card-details { animation: none; }
+  /* Opening / closing a card: short crossfade of the page instead of moving cards */
+  ::view-transition-group(root),
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.2s;
+    animation-timing-function: ease-out;
+  }
 }
 
 /* Language: show only the active language */
@@ -268,7 +407,7 @@ html[lang="fr"] [lang="en"] { display: none !important; }
   transition: transform 0.25s ease;
 }
 
-.lang-switch[data-active="fr"]::before { transform: translateX(100%); }
+.lang-switch[data-active="en"]::before { transform: translateX(100%); }
 .lang-switch button {
   position: relative;
   z-index: 1;
