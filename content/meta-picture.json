@@ -1,0 +1,18 @@
+[
+	{
+		"filename" : "2001-nyos.png",
+		"legend_raw" : "The highest ever recorded jet height (46 m) at Lake Nyos: column C2001 just after priming (February 2001). Progressively, a red spot will develop around the degassing platform, due to the oxidation of ferrous iron present as siderite in the discharged water. This iron returns to the lake bottom as ferrous hydroxide while degassed water thickens the mixolimnion",
+		"legend_fr" : "Lac Nyos (Cameroun), février 2001 : la première colonne permanente de dégazage, juste après sa mise en route. Son jet atteint 46 mètres, la plus grande hauteur jamais mesurée. Par la suite, une tache rouge apparaît autour de la plateforme : le fer contenu dans l’eau rejetée rouille au contact de l’air, puis retombe au fond du lac.",
+		"legend_en" : "Lake Nyos (Cameroon), February 2001: the first permanent degassing column, just after it was started. Its jet reaches 46 metres, the greatest height ever recorded. Later, a red patch appears around the platform: the iron contained in the discharged water rusts in contact with the air, then sinks back to the bottom of the lake.",
+		"alt_fr" : "Jet d’eau et de gaz de la colonne de dégazage au milieu du lac Nyos, entouré de collines verdoyantes, Cameroun, 2001",
+		"alt_en" : "Water and gas jet from the degassing column in the middle of Lake Nyos, surrounded by green hills, Cameroon, 2001"
+	},
+	{
+		"filename" : "illustration.jpg",
+		"legend_raw" : "Dessin global d'une installation industrielle (solution de type offshore).",
+		"legend_fr" : "Dessin d’une station industrielle d’extraction du méthane installée sur le lac (solution de type offshore). Une colonne suspendue sous une barge flottante remonte l’eau profonde chargée de gaz. Le méthane est séparé et purifié, puis envoyé par un gazoduc sous-marin jusqu’à une centrale électrique sur la rive ; l’eau dégazée est renvoyée en profondeur.",
+		"legend_en" : "Drawing of an industrial methane extraction station installed on the lake (offshore-type solution). A column hanging under a floating barge brings up the gas-laden deep water. The methane is separated and purified, then sent through an underwater pipeline to a power plant on the shore; the degassed water is sent back to the depths.",
+		"alt_fr" : "Schéma d’une station d’extraction du méthane sur un lac : barge flottante, colonne d’extraction, séparateur, conduites de réinjection de l’eau dégazée et gazoduc sous-marin vers une centrale électrique",
+		"alt_en" : "Diagram of a methane extraction station on a lake: floating barge, extraction column, separator, degassed water reinjection pipes and submarine gas pipeline to a power plant"
+	}
+]
